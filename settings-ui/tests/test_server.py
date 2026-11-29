@@ -3,6 +3,7 @@ import importlib.util
 import os
 import sys
 import unittest
+import urllib.request  # imported before sys.platform is patched for the darwin tests
 from pathlib import Path
 from types import SimpleNamespace
 from unittest import mock
